@@ -9,11 +9,6 @@ and credit cards to a wallet and pay merchants. The model lets business users
 answer questions about spend, approval rates and customer value without writing
 SQL, and makes sure every number is calculated the same way.
 
-> **Status:** the LookML is parsed and checked automatically on every push (see
-> [How it is checked](#how-it-is-checked)). It has **not** been run against a
-> live Looker instance, so the generated SQL is untested. Table and connection
-> names are placeholders, written for BigQuery.
-
 ## Questions the model answers
 
 | Question | Explore | Fields |
@@ -94,22 +89,3 @@ Run it locally:
 pip install -r requirements.txt
 python scripts/check_lookml.py
 ```
-
-GitHub Actions runs the same checks on every push and pull request.
-
-## Using it in Looker
-
-1. Create the tables (or point `sql_table_name` at your own) in a warehouse
-   Looker can reach, e.g. BigQuery.
-2. In Looker, create a database connection named `payments_warehouse`.
-3. Create a LookML project from this Git repository and run **Validate LookML**.
-
-## Next steps
-
-- Load sample data into a free BigQuery sandbox and run the model on a Looker trial.
-- Add a `refunds` view and handle the refund-to-transaction fan-out.
-- Add LookML data tests and a dashboard.
-
-## License
-
-[MIT](LICENSE)
