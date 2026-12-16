@@ -1,8 +1,6 @@
 [README.md](https://github.com/user-attachments/files/36457026/README.md)
 # Payments wallet: a LookML semantic layer
 
-[![LookML checks](../../actions/workflows/lookml-checks.yml/badge.svg)](../../actions/workflows/lookml-checks.yml)
-
 A personal learning project: a [Looker](https://cloud.google.com/looker) semantic
 model, written in LookML, for a card-payments wallet app. Customers link debit
 and credit cards to a wallet and pay merchants. The model lets business users
